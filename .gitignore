@@ -1,0 +1,8 @@
+# customer and sales data
+bills.txt
+sales.txt
+sales_history.txt
+
+# compiled files
+*.exe
+*.o
