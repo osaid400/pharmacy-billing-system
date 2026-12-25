@@ -2,6 +2,7 @@
 bills.txt
 sales.txt
 sales_history.txt
+medicines.txt
 
 # compiled files
 *.exe
